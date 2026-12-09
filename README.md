@@ -216,6 +216,11 @@ Portfolio showcasing development work and projects.
 - **Issuing Organization:** IBM SkillsBuild
 - **Issued:** December 2026
 - **Digital Credential:** [View Certificate ↗](https://www.credly.com/badges/87129842-bce4-475d-90c1-46651793c922/public_url)
+- **Course:** [View Course ↗]([https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058600](https://skills.yourlearning.ibm.com/activity/PLAN-56705048DB3F?focuslmsId=ALM-COURSE_3955165))
+
+- **Certificate:** Prompt Engineering: Shaping Better AI Responses
+- **Issuing Organization:** IBM SkillsBuild
+- **Completed:** November 28, 2026
 - **Course:** [View Course ↗](https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058600)
 
 
