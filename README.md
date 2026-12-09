@@ -207,39 +207,16 @@ Portfolio showcasing development work and projects.
 
 ---
 
-<h2>🎓 Certifications & Professional Learning</h2>
 
-<table width="100%">
-<tr>
-<td width="100%" style="padding: 20px; border: 1px solid #30363d; border-radius: 10px;">
+## 🎓 Certifications & Professional Learning
 
-<h3>🏅 IBM SkillsBuild</h3>
+### 🏅 IBM SkillsBuild
 
-<p>
-<strong>Certificate:</strong><br/>
-IBM SkillsBuild Course
-</p>
-
-<p>
-<strong>Issuing Organization:</strong><br/>
-IBM SkillsBuild
-</p>
-
-<p>
-<strong>Issued:</strong><br/>
-November 2026
-</p>
-
-<p>
-<a href="https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058600" target="_blank">
-View Certificate ↗
-</a>
-</p>
-
-</td>
-</tr>
-</table>
-
+- **Certificate:** AI Fundamentals: Foundations for Understanding AI
+- **Issuing Organization:** IBM SkillsBuild
+- **Issued:** December 2026
+- **Digital Credential:** [View Certificate ↗](https://www.credly.com/badges/87129842-bce4-475d-90c1-46651793c922/public_url)
+- **Course:** [View Course ↗](https://skills.yourlearning.ibm.com/activity/ALM-COURSE_4058600)
 
 
 ## 📊 GitHub Analytics
